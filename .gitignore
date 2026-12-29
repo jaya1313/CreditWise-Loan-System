@@ -1,0 +1,14 @@
+# Dataset
+loan_approval_data.csv
+*.csv
+
+# JupyterLab & Anaconda local metadata
+.ipynb_checkpoints/
+.virtual_documents/
+anaconda_projects/
+*.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
